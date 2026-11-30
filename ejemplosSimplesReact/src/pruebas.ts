@@ -128,6 +128,10 @@ class Moto {
         this.cantidadGasolina = 0
     }
 
+    public obtenerMarca(): string {
+        return this.marca
+    }
+
     public acelerar():void {
         // imagina que acelero
     }
@@ -135,6 +139,7 @@ class Moto {
 
 const miMoto = new Moto('Honda')
 console.log(miMoto)
+console.log(miMoto.obtenerMarca())
 
 interface Volador {
     volar(): void
@@ -231,7 +236,7 @@ console.log(personaHospital4)
 interface Producto {
     nombre: string,
     precio: number,
-    direccion: {
+    direccion?: {
         ciudad: string
     }
 }
